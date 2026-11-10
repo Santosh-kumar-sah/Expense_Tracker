@@ -516,9 +516,7 @@ Contributions, feature suggestions, and bug reports are welcome!
 
 ---
 
-## 🛡️ License & Author
 
-Distributed under the **MIT License**. See `LICENSE` for details.
 
 <p align="center">
   Crafted with ❤️ by <a href="https://github.com/Santosh-kumar-sah" target="_blank"><b>Santosh Kumar Sah</b></a>
