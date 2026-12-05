@@ -495,26 +495,7 @@ The MongoDB Atlas database comprises four primary collections:
 
 ---
 
-## 🤝 Contributing
 
-Contributions, feature suggestions, and bug reports are welcome!
-
-1. **Fork the Repository**
-2. **Create your Feature Branch:**
-   ```bash
-   git checkout -b feature/amazing-feature
-   ```
-3. **Commit your Changes:**
-   ```bash
-   git commit -m "feat: add amazing feature"
-   ```
-4. **Push to the Branch:**
-   ```bash
-   git push origin feature/amazing-feature
-   ```
-5. **Open a Pull Request**
-
----
 
 
 
